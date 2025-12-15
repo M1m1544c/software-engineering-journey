@@ -1,6 +1,6 @@
 # software-engineering-journey
 
-Hi, I'm Mimi
+Hi, I'm Rubiinan Miracle Isaac (Mimi)
 I am a software engineering student passionate about building real-world applications.
 
 ## What I'm Learning
